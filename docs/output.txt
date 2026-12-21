@@ -1,0 +1,31 @@
+﻿
+========== Exécution standard TP 17 (3 employés) ==========
+JSON encode: 0.185ms
+JSON decode: 0.034ms
+XML encode: 1.245ms
+XML decode: 7.661ms
+Protobuf encode: 1.705ms
+Protobuf decode: 1.044ms
+Taille JSON     : 127 octets
+Taille XML      : 224 octets
+Taille Protobuf : 41 octets
+Gain Protobuf vs JSON : 67.7 %
+Gain Protobuf vs XML  : 81.7 %
+Vérification décodage -> JSON:3, XML:3, Protobuf:3
+
+Fichiers écrits : data.json, data.xml, data.proto
+
+========== Benchmark volumétrique (1000 employés) ==========
+JSON encode: 0.509ms
+JSON decode: 0.715ms
+XML encode: 23.885ms
+XML decode: 81.933ms
+Protobuf encode: 8.732ms
+Protobuf decode: 5.652ms
+Taille JSON     : 46720 octets
+Taille XML      : 78721 octets
+Taille Protobuf : 21426 octets
+Gain Protobuf vs JSON : 54.1 %
+Gain Protobuf vs XML  : 72.8 %
+Vérification décodage -> JSON:1000, XML:1000, Protobuf:1000
+
